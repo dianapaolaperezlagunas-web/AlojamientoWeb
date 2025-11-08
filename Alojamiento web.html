@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Alojamiento Web — Conceptos y opciones</title>
+  <meta name="description" content="Explicación clara y responsiva sobre qué es el alojamiento web, tipos, ventajas y cómo elegir uno.">
+  <style>
+    :root{--accent:#2563eb;--muted:#6b7280;--bg:#0f172a;--card:#0b1220}
+    *{box-sizing:border-box}
+	  
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,#f8fafc 0%, #eef2ff 100%);color:#0f172a;line-height:1.5}
+	  
+    header{background:white;box-shadow:0 2px 8px rgba(15,23,42,.06);position:sticky;top:0;z-index:40}
+	  
+    .container{max-width:1100px;margin:0 auto;padding:1rem}
+	  
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+	  
+    .brand{font-weight:700;color:var(--accent)}
+	  
+    nav ul{display:flex;gap:1rem;list-style:none;padding:0;margin:0}
+	  
+    nav a{text-decoration:none;color:var(--muted);font-weight:600}
+	  
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:2rem;align-items:center;padding:2.25rem 0}
+	  
+    .hero h1{margin:0 0 .5rem;font-size:clamp(1.6rem,3.5vw,2.4rem)}
+	  
+    .hero img{width:100%;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.1)}
+	  
+    .badge{display:inline-block;padding:.25rem .5rem;border-radius:999px;background:rgba(37,99,235,.08);color:var(--accent);font-weight:700;font-size:.85rem}
+	  
+    .card{background:white;border-radius:12px;padding:1rem;box-shadow:0 6px 18px rgba(15,23,42,.06)}
+	  
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+	  
+    .feature{padding:1rem;border-radius:8px;background:linear-gradient(180deg,#fff,#f8fafc)}
+	  
+    .section{padding:2rem 0}
+	  
+    .types{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+	  
+    .types img{width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:.5rem}
+	  
+    .footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
+    @media (max-width:920px){.hero{grid-template-columns:1fr;}.grid{grid-template-columns:repeat(2,1fr)}.types{grid-template-columns:1fr}.nav{align-items:flex-start}}
+    @media (max-width:560px){.grid{grid-template-columns:1fr}.hero{padding:1rem 0}.container{padding:0.75rem}}
+	  
+    .muted{color:var(--muted)}
+	  
+    .cta{display:inline-block;padding:.6rem 1rem;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:700}
+	  
+    .accordion button{width:100%;text-align:left;padding:.75rem;border:0;background:transparent;font-weight:700}
+	  
+    .accordion .panel{padding:0 1rem 1rem;color:var(--muted)}
+	  
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">AlojamientoWeb</div>
+      <nav>
+        <ul>
+          <li><a href="#que-es">¿Qué es?</a></li>
+          <li><a href="#tipos">Tipos</a></li>
+          <li><a href="#requisitos">Requisitos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="badge">Guía rápida</span>
+        <h1 id="que-es">¿Qué es el alojamiento web?</h1>
+        <p class="muted">Servicio que almacena y sirve sitios y aplicaciones web para que sean accesibles desde navegadores y dispositivos. Incluye servidores, recursos de red, seguridad y soporte.</p>
+        <p style="margin-top:1rem">Esta página resume conceptos clave —tipos de alojamiento, ventajas, características y cómo elegir según tus necesidades— con una estructura clara y responsiva.</p>
+        <p style="margin-top:1rem"><a class="cta" href="#tipos">Ver tipos</a></p>
+      </div>
+    <img src="alojamientoweb.jpeg" width="550" alt=""/> </section>
+
+    <section class="section" id="tipos">
+      <h2>Tipos de alojamiento</h2>
+      <div class="types" style="margin-top:1rem">
+        <div class="card">
+          <h3>Alojamiento compartido</h3>
+          <p class="muted">Plan económico donde varios sitios comparten recursos de un mismo servidor. Ideal para sitios pequeños y blogs.</p>
+          <ul class="muted">
+            <li>Bajo coste</li>
+            <li>Fácil puesta en marcha</li>
+            <li>Menos control y aislamiento</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>VPS (Servidor Privado Virtual)</h3>
+          <p class="muted">Partición virtual de un servidor físico que ofrece mayor control, recursos dedicados y opción de instalar software personalizado.</p>
+          <ul class="muted"><li>Escalable</li><li>Buen balance coste/beneficio</li><li>Requiere conocimientos técnicos</li></ul>
+        </div>
+        <div class="card">
+          <h3>Servidor dedicado</h3>
+          <p class="muted">Servidor físico completo para un solo cliente. Alta personalización y rendimiento, pero mayor coste.</p>
+        </div>
+        <div class="card">
+          <h3>Alojamiento en la nube</h3>
+          <p class="muted">Recursos distribuidos y replicados en clústeres; permite escalado automático y pago por uso.</p>
+          <ul class="muted"><li>Alta disponibilidad</li><li>Redundancia automática</li><li>Pago por consumo</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="requisitos">
+      <h2>Requisitos y buenas prácticas</h2>
+      <div class="card" style="margin-top:1rem">
+        <div class="accordion">
+          <div>
+            <button onclick="togglePanel(0)">Espacio en disco y ancho de banda</button>
+            <div class="panel" id="panel-0">Calcula almacenamiento y transferencia esperada (crecimiento incluido). A mayor tráfico, más ancho de banda necesitarás.</div>
+          </div>
+          <div>
+            <button onclick="togglePanel(1)">Seguridad y copias</button>
+            <div class="panel" id="panel-1" style="display:none">Implementa HTTPS, backups regulares y controles de acceso. Verifica cumplimiento si manejas datos sensibles.</div>
+          </div>
+          <div>
+            <button onclick="togglePanel(2)">Soporte y monitoreo</button>
+            <div class="panel" id="panel-2" style="display:none">Asegúrate de que el proveedor ofrezca monitoreo, soporte y opciones de recuperación ante fallos.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Cómo elegir</h2>
+      <div class="card" style="margin-top:1rem">
+        <ol class="muted">
+          <li>Define tráfico estimado y recursos (CPU/RAM/espacio).</li>
+          <li>Decide nivel de control y presupuesto (compartido vs dedicado vs nube).</li>
+          <li>Comprueba SLA, opciones de backup y escalado automático.</li>
+          <li>Valora seguridad y cumplimiento según el tipo de datos que manejes.</li>
+        </ol>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+          <div>2025 Diana Paola Pérez Lagunas</div>
+          <div class="muted">Fuente: artículo "¿En qué consiste el alojamiento web?" (AWS)</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    function togglePanel(i){
+      const el=document.getElementById('panel-'+i);
+      if(!el) return;
+      el.style.display = (el.style.display==='block')? 'none':'block';
+    }
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{e.preventDefault();const t=document.querySelector(a.getAttribute('href'));if(t) t.scrollIntoView({behavior:'smooth',block:'start'});});
+    });
+  </script>
+</body>
+</html>
+
